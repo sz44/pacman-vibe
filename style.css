@@ -1,0 +1,20 @@
+*{box-sizing:border-box}
+body{margin:0;background:#09151d;color:#fff2cb;display:grid;place-items:center;min-height:100svh;font:bold 15px monospace}
+#woods{position:fixed;inset:0;width:100%;height:100%;z-index:-1}
+canvas{image-rendering:pixelated;display:block;width:100%}
+main{width:min(94vw,600px,72svh);text-align:center;padding:14px 0}
+h1{margin:0 auto 14px;width:80%;line-height:0}
+header,section{display:flex;align-items:center;gap:12px}
+header{justify-content:space-between;text-align:left;color:#98cabc;text-transform:uppercase;letter-spacing:2px;font-size:12px;padding:0 5px 12px}
+b{display:block;color:#fff2cb;font-size:clamp(16px,4vw,22px);margin-top:3px}
+#lives{color:#ff8078;letter-spacing:3px}
+#board{background:#101929;border:5px solid #244e49;outline:2px solid #548372;border-radius:10px;box-shadow:0 7px #06121a;touch-action:none}
+section{margin:21px auto 0;justify-content:center}
+button{cursor:pointer;background:#21413f;color:#d6ffe7;border:2px solid #518172;border-radius:7px;font:bold 24px monospace;height:46px;width:48px;box-shadow:0 4px #08141a;touch-action:manipulation}
+#sound{height:39px;width:40px;font-size:21px}
+#action{width:56%;font-size:17px;text-transform:uppercase;letter-spacing:1px;background:#ffcf65;color:#342716;border-color:#ffea95;box-shadow:0 4px #b96c32,0 7px #08141a}
+button:hover{filter:brightness(1.15)}
+button:active{transform:translateY(3px)}
+p,footer{font-size:clamp(11px,3vw,14px);color:#bbd3c8;text-shadow:0 2px #07101c}
+p{margin:22px 0 8px}
+span{color:#ffd467}i{color:#65ffff;font-style:normal}

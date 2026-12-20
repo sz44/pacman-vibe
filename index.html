@@ -1,0 +1,17 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Moss Run</title>
+<link rel="stylesheet" href="style.css">
+<canvas id="woods" aria-hidden="true"></canvas>
+<main>
+<h1 aria-label="Moss Run"><canvas id="logo" width="112" height="19"></canvas></h1>
+<header><div>Score<b id="score">0000</b></div><div>Best<b id="best">0000</b></div><div>Lives<b id="lives"></b></div><button id="sound" aria-label="Toggle sound">♫</button></header>
+<canvas id="board" width="570" height="450" aria-label="Maze with a fox, fireflies, crystals and bats"></canvas>
+<section><button id="action">▶ Start game</button><button id="reset" aria-label="Restart game">↻</button></section>
+<p id="hint">Arrow keys or WASD to move · Space to pause</p>
+<footer><span>●</span> Collect fireflies　<i>♦</i> Freeze bats</footer>
+</main>
+<script src="game.js"></script>
+</html>
